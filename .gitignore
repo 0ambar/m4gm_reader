@@ -1,0 +1,12 @@
+# Dependencias de Node.js
+node_modules/
+
+# Sesión guardada por Playwright (contiene cookies/tokens sensibles)
+state.json
+
+# Variables de entorno con credenciales — NUNCA subir al repositorio
+.env
+
+# Logs
+*.log
+npm-debug.log*
