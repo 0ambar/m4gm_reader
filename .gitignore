@@ -4,6 +4,9 @@ node_modules/
 # Sesión guardada por Playwright (contiene cookies/tokens sensibles)
 state.json
 
+# Contenido extraído (generado automáticamente)
+output.md
+
 # Variables de entorno con credenciales — NUNCA subir al repositorio
 .env
 

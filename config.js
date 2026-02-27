@@ -16,7 +16,7 @@ const config = {
   // --- URLs de la plataforma ---
   urls: {
     login: "https://m4gm.com/moodle/login/",
-    course: "https://m4gm.com/moodle/course/view.php?id=19",
+    course: "https://m4gm.com/moodle/mod/assign/view.php?id=1102",
   },
 
   // --- Selectores del formulario de login ---
@@ -25,13 +25,15 @@ const config = {
     password: "#password",
     loginBtn: "#loginbtn",
     // Selector CSS del contenido principal del curso en Moodle
-    courseContent: "#region-main",
+    courseContent: "#intro",
   },
 
   // --- Rutas de archivos generados ---
   paths: {
     // Archivo donde se guarda la sesión autenticada
     storageState: "./state.json",
+    // Archivo Markdown de salida con el contenido extraído
+    output: "./output.md",
   },
 
   // --- Configuración del navegador ---
